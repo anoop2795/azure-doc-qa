@@ -1,0 +1,7 @@
+flask
+azure-storage-blob
+azure-search-documents
+openai
+PyPDF2
+python-dotenv
+gunicorn
